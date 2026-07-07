@@ -1,0 +1,11 @@
+{
+  "profile": {
+    "my_account": "Akun Saya",
+    "change_language": "Ubah ke English",
+    "profile": "Profil Saya",
+    "change_password": "Ubah Kata Sandi",
+    "address": "Alamat Lengkap",
+    "bank_account": "Rekening & Akun Bank",
+    "logout": "Keluar"
+  }
+}

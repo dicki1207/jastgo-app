@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "187041375324",
+    "project_id": "jastgo-1bf3c",
+    "storage_bucket": "jastgo-1bf3c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:187041375324:android:f29ba3f43663ec119b7299",
+        "android_client_info": {
+          "package_name": "com.jastgo.jastgo_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "187041375324-qqrdlp2vpvg49l2umrc102aue5s0pf84.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.jastgo.jastgo_app",
+            "certificate_hash": "ca5e264abe90d56973704966246aa7fbd5d16521"
+          }
+        },
+        {
+          "client_id": "187041375324-n5vlu0ej3cetjkcqiad4d2nlfvglgito.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyByng8jwPxg3rNd1DpSI6IPeNTZd_mAadM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "187041375324-n5vlu0ej3cetjkcqiad4d2nlfvglgito.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

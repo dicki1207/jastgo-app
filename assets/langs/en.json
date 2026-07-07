@@ -1,0 +1,11 @@
+{
+  "profile": {
+    "my_account": "My Account",
+    "change_language": "Change to Indonesia",
+    "profile": "My Profile",
+    "change_password": "Change Password",
+    "address": "Full Address",
+    "bank_account": "Bank Accounts",
+    "logout": "Log Out"
+  }
+}
